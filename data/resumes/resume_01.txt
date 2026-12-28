@@ -1,0 +1,32 @@
+PRIYA SHARMA
+
+Email: priya.sharma@gmail.com
+
+PROFESSIONAL SUMMARY
+
+Data Analyst with experience in Python,
+SQL and business intelligence.
+
+WORK EXPERIENCE
+
+Data Analyst
+ABC Technologies
+January 2022 - December 2024
+
+Junior Data Analyst
+XYZ Solutions
+January 2020 - December 2021
+
+EDUCATION
+
+B.Tech in Computer Science
+2016 - 2020
+
+SKILLS
+
+Python
+SQL
+Power BI
+Excel
+Machine Learning
+Data Visualization
