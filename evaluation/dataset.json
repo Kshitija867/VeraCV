@@ -1,0 +1,203 @@
+
+[
+  {
+    "id": "resume_01",
+    "resume_text": "PRIYA SHARMA\nEmail: priya.sharma@gmail.com\n\nWORK EXPERIENCE\nData Analyst\nJanuary 2022 - December 2024\nJunior Data Analyst\nJanuary 2020 - December 2021\n\nEDUCATION\nB.Tech 2016 - 2020\n\nSKILLS\nPython\nSQL\nPower BI\nExcel\nMachine Learning\nData Visualization",
+    "expected": {
+      "name": "Priya Sharma",
+      "email": "priya.sharma@gmail.com",
+      "total_years_experience": 5.0,
+      "skills": ["Python", "SQL", "Power BI", "Excel", "Machine Learning", "Data Visualization"]
+    }
+  },
+  {
+    "id": "resume_02",
+    "resume_text": "RAHUL VERMA\nEmail: rahul.verma@gmail.com\n\nWORK EXPERIENCE\nSoftware Developer\n2020 - 2022\n\nSKILLS\nJava\nSQL\nGit",
+    "expected": {
+      "name": "Rahul Verma",
+      "email": "rahul.verma@gmail.com",
+      "total_years_experience": 3.0,
+      "skills": ["Java", "SQL", "Git"]
+    }
+  },
+  {
+    "id": "resume_03",
+    "resume_text": "ANANYA DESHMUKH\nEmail: ananya.d@gmail.com\n\nPROFESSIONAL SUMMARY\nInterested in data science and analytics.\n\nSKILLS\nPython\nPandas\nNumPy\nTableau",
+    "expected": {
+      "name": "Ananya Deshmukh",
+      "email": "ananya.d@gmail.com",
+      "total_years_experience": null,
+      "skills": ["Python", "Pandas", "NumPy", "Tableau"]
+    }
+  },
+  {
+    "id": "resume_04",
+    "resume_text": "Email: candidate04@gmail.com\nPhone: 9876543210\n\nWORK EXPERIENCE\nDeveloper\nJanuary 2021 - December 2023\n\nSKILLS\nPython\nDjango\nREST API",
+    "expected": {
+      "name": null,
+      "email": "candidate04@gmail.com",
+      "total_years_experience": 3.0,
+      "skills": ["Python", "Django", "REST API"]
+    }
+  },
+  {
+    "id": "resume_05",
+    "resume_text": "KARAN MEHTA\nEmail: karan@gmail.com\nAlternate: karan.mehta@yahoo.com\n\nWORK EXPERIENCE\nAnalyst\nJanuary 2020 - December 2021\n\nSKILLS\nExcel\nSQL",
+    "expected": {
+      "name": "Karan Mehta",
+      "email": null,
+      "total_years_experience": 2.0,
+      "skills": ["Excel", "SQL"]
+    }
+  },
+  {
+    "id": "resume_06",
+    "resume_text": "NEHA KULKARNI\nEmail: neha.k@gmail.com\n\nWORK EXPERIENCE\nCompany A\nJanuary 2020 - December 2022\nCompany B\nJanuary 2022 - December 2024\n\nSKILLS\nPython\nAWS\nDocker",
+    "expected": {
+      "name": "Neha Kulkarni",
+      "email": "neha.k@gmail.com",
+      "total_years_experience": 5.0,
+      "skills": ["Python", "AWS", "Docker"]
+    }
+  },
+  {
+    "id": "resume_07",
+    "resume_text": "ARJUN PATIL\nEmail: arjun.patil@gmail.com\n\nWORK EXPERIENCE\nJunior Developer\n2018 - 2019\n\nEDUCATION\nB.E. 2014 - 2018\n\nSKILLS\nC++\nLinux\nGitHub",
+    "expected": {
+      "name": "Arjun Patil",
+      "email": "arjun.patil@gmail.com",
+      "total_years_experience": 2.0,
+      "skills": ["C++", "Linux", "GitHub"]
+    }
+  },
+  {
+    "id": "resume_08",
+    "resume_text": "SNEHA JOSHI\n\nWORK EXPERIENCE\nData Engineer\nJanuary 2023 - December 2023\n\nSKILLS\nPySpark\nAzure Data Factory\nDatabricks",
+    "expected": {
+      "name": "Sneha Joshi",
+      "email": null,
+      "total_years_experience": 1.0,
+      "skills": ["PySpark", "Azure Data Factory", "Databricks"]
+    }
+  },
+  {
+    "id": "resume_09",
+    "resume_text": "VIKRAM RAO\nEmail: vikram.rao@gmail.com\n\nWORK EXPERIENCE\nConsultant\nJanuary 2019 - December 2020\n\nEDUCATION\nMBA 2016 - 2018",
+    "expected": {
+      "name": "Vikram Rao",
+      "email": "vikram.rao@gmail.com",
+      "total_years_experience": 2.0,
+      "skills": []
+    }
+  },
+  {
+    "id": "resume_10",
+    "resume_text": "ISHA GUPTA\nEmail: isha.gupta@gmail.com\n\nWORK EXPERIENCE\nCloud Engineer\nJanuary 2021 - Present\n\nSKILLS\nAWS\nMicrosoft Azure\nDocker\nKubernetes",
+    "expected": {
+      "name": "Isha Gupta",
+      "email": "isha.gupta@gmail.com",
+      "total_years_experience": 6.0,
+      "skills": ["AWS", "Microsoft Azure", "Docker", "Kubernetes"]
+    }
+  },
+  {
+    "id": "resume_11",
+    "resume_text": "ADITYA NAIR\nEmail: aditya.nair@gmail.com\n\nWORK EXPERIENCE\nPython Developer\nJan 2020 - Dec 2021\n\nSKILLS\nPython\nFlask\nMySQL",
+    "expected": {
+      "name": "Aditya Nair",
+      "email": "aditya.nair@gmail.com",
+      "total_years_experience": 2.0,
+      "skills": ["Python", "Flask", "MySQL"]
+    }
+  },
+  {
+    "id": "resume_12",
+    "resume_text": "MEERA SHAH\nEmail: meera.shah@gmail.com\n\nWORK EXPERIENCE\nProject Coordinator\nABC Services\n\nEDUCATION\nBBA 2017 - 2020\n\nSKILLS\nExcel\nPower BI",
+    "expected": {
+      "name": "Meera Shah",
+      "email": "meera.shah@gmail.com",
+      "total_years_experience": null,
+      "skills": ["Excel", "Power BI"]
+    }
+  },
+  {
+    "id": "resume_13",
+    "resume_text": "Email: candidate13@gmail.com\nPhone: 9999999999\nWORK EXPERIENCE\nDeveloper\n2022 - 2023\nSKILLS\nPython\nSQL",
+    "expected": {
+      "name": null,
+      "email": "candidate13@gmail.com",
+      "total_years_experience": 2.0,
+      "skills": ["Python", "SQL"]
+    }
+  },
+  {
+    "id": "resume_14",
+    "resume_text": "ROHAN DESAI\nEmail: rohan.desai@gmail.com\n\nWORK EXPERIENCE\nSupport Engineer\nJanuary 2019 - December 2020\nSystem Engineer\nJanuary 2022 - December 2023\n\nSKILLS\nLinux\nAWS\nGit",
+    "expected": {
+      "name": "Rohan Desai",
+      "email": "rohan.desai@gmail.com",
+      "total_years_experience": 4.0,
+      "skills": ["Linux", "AWS", "Git"]
+    }
+  },
+  {
+    "id": "resume_15",
+    "resume_text": "TANVI MORE\nEmail: tanvi.more@gmail.com\n\nWORK EXPERIENCE\nAnalyst\nMarch 2021 - February 2022\n\nSKILLS\nSQL\nTableau\nExcel",
+    "expected": {
+      "name": "Tanvi More",
+      "email": "tanvi.more@gmail.com",
+      "total_years_experience": 1.0,
+      "skills": ["SQL", "Tableau", "Excel"]
+    }
+  },
+  {
+    "id": "resume_16",
+    "resume_text": "OMKAR JADHAV\nEmail: omkar.j@gmail.com\n\nWORK EXPERIENCE\nAI Developer\n2022 - 2023\n\nSKILLS\nML\nDL\npy\nsklearn\nTensorFlow\nPyTorch",
+    "expected": {
+      "name": "Omkar Jadhav",
+      "email": "omkar.j@gmail.com",
+      "total_years_experience": 2.0,
+      "skills": ["Machine Learning", "Deep Learning", "Python", "Scikit-learn", "TensorFlow", "PyTorch"]
+    }
+  },
+  {
+    "id": "resume_17",
+    "resume_text": "DIVYA IYER\nEmail: divya.iyer@gmail.com\nEmail: DIVYA.IYER@GMAIL.COM\n\nWORK EXPERIENCE\nAnalyst\nJanuary 2020 - December 2021\n\nSKILLS\nData Analysis\nExcel\nSQL",
+    "expected": {
+      "name": "Divya Iyer",
+      "email": "divya.iyer@gmail.com",
+      "total_years_experience": 2.0,
+      "skills": ["Data Analysis", "Excel", "SQL"]
+    }
+  },
+  {
+    "id": "resume_18",
+    "resume_text": "KABIR SINGH\nEmail: kabir.singh@gmail.com\n\nWORK EXPERIENCE\nSoftware Engineer\n2021 - 2022\n\nSKILLS\nJavaScript\nTypeScript\nReact\nNode.js\nC++\nC#",
+    "expected": {
+      "name": "Kabir Singh",
+      "email": "kabir.singh@gmail.com",
+      "total_years_experience": 2.0,
+      "skills": ["JavaScript", "TypeScript", "React", "Node.js", "C++", "C#"]
+    }
+  },
+  {
+    "id": "resume_19",
+    "resume_text": "NISHA REDDY\nEmail: nisha.reddy@gmail.com\n\nEDUCATION\nB.Tech in Computer Science\n2020 - 2024\n\nSKILLS\nPython\nArtificial Intelligence\nData Science",
+    "expected": {
+      "name": "Nisha Reddy",
+      "email": "nisha.reddy@gmail.com",
+      "total_years_experience": null,
+      "skills": ["Python", "Artificial Intelligence", "Data Science"]
+    }
+  },
+  {
+    "id": "resume_20",
+    "resume_text": "DEV MALHOTRA\nEmail: dev.malhotra@gmail.com\n\nWORK EXPERIENCE\nDeveloper\nDecember 2024 - January 2022\nAnalyst\nJanuary 2020 - December 2021\n\nSKILLS\nPython\nSQL\nMongoDB",
+    "expected": {
+      "name": "Dev Malhotra",
+      "email": "dev.malhotra@gmail.com",
+      "total_years_experience": 2.0,
+      "skills": ["Python", "SQL", "MongoDB"]
+    }
+  }
+]
